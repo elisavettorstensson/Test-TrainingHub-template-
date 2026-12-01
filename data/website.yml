@@ -71,11 +71,11 @@ website:
 
   labels:
     # Button that links to the current training instance.
-    hero_view_current_label: "Take me to the current instance"
+    hero_view_current_label: "Take me to the course"
     # Button that links to the registration of the current instance.
     # Only shown when the current instance has a registration_url in
     # data/instances.yml.
-    hero_registration_open_label: "Register now"
+    hero_registration_open_label: "Register soon"
     # Heading of the banner that lists all training instances.
     instances_band_title: "All training instances"
 

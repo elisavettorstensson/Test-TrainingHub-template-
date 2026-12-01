@@ -116,7 +116,7 @@ course:
 
   # Organisations responsible for the training.
   organizers:
-    - "NBIS- National Bioinformatics Infrastructure Sweden"
+    - "National Bioinformatics Infrastructure Sweden (NBIS)"
 
   # Organisations funding the training, if applicable.
   # Example:
@@ -124,7 +124,7 @@ course:
   #     - funder: "European Commission"
   #       grant_number: "101057388"
   #       grant_title: "Name of the project"
-  # funding: []
+  #    funding: []
 
   # --------------------------------------------------
   # Reuse, citation and DOI

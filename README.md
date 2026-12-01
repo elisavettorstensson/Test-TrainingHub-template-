@@ -68,10 +68,10 @@ of each instance are on its own `release-YYMM` branch.
 
 | Name | Role | Author | ORCID | Affiliation |
 |------|------|--------|-------|-------------|
-| Firstname1 Lastname1 | Founder | Yes |  | Institution or organisation |
-| Firstname2 Lastname2 | Founder | Yes |  | Institution or organisation |
-| Elisavet Torstensson | Contributor | Yes |  | NBIS |
-| Mattias Strömberg | Contributor | Yes |  | NBIS |
+| Elisavet Torstensson | Founder | Yes |  | NBIS Data Management Team |
+| Mattias Strömberg | Founder | Yes |  | NBIS Data Management Team |
+| Elin Kronander | Contributor | Yes |  | NBIS |
+| Niclas Jareborg | Contributor | Yes |  | NBIS |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
@@ -90,7 +90,7 @@ welcome to contribute. Create an issue in this repository.
 
 If you use these materials, please cite them as:
 
-> Lastname1, F.; Lastname2, F.; Torstensson, E.; Strömberg, M. Working with Human data. https://elisavettorstensson.github.io/Test-TrainingHub-template-/
+> Torstensson, E.; Strömberg, M.; Kronander, E.; Jareborg, N. Working with Human data. https://elisavettorstensson.github.io/Test-TrainingHub-template-/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
