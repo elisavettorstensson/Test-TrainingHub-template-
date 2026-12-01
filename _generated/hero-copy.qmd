@@ -1,7 +1,7 @@
 :::{.hero__title}
-Training title
+Working with Human data
 :::
 
 :::{.hero__subtitle}
-Training subtitle
+Especially with Sensitive Personal Data
 :::

@@ -1,152 +1,110 @@
-# SciLifeLab Training Webpage Template
+  How to use this file:
+    How to use this file:
+    1. Set "template: false" in data/website.yml.
+    2. Copy this file over the README.md in the root of the main
+       branch (../README.md, one folder up from this file).
+    3. Fill in the parts marked "Write this yourself".
+    4. Delete this comment and the "Template" note below it.
 
-The SciLifeLab Training Webpage Template is a Quarto-based template for
-creating, publishing and maintaining FAIR, reusable training websites
-with GitHub Pages.
+  The sections between the "generated" markers are filled in
+  automatically from the data files in data/ every time the website
+  is rendered. Do not edit them by hand: edit the data files instead.
+  Everything outside the markers is yours to write and is kept.
+-->
 
-The published template is available at:
 
-**[SciLifeLab Training Webpage Template](https://scilifelab-training.github.io/scilifelab-training-template/)**
+<!-- generated:header -->
+# Working with Human data
 
-The template provides:
+[![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-- a landing page with general information about a training, on the
-  `main` branch;
-- separate training instances, each maintained in a `release-YYMM`
-  branch;
-- automated publication of the landing page and training instances
-  through GitHub Pages;
-- citation, archiving and discovery metadata (`CITATION.cff`,
-  `.zenodo.json` and Bioschemas) generated from the same data files.
+*Especially with Sensitive Personal Data*
 
-> [!IMPORTANT]
-> **On every branch, you only edit a few things:**
->
-> 1. **`README.md`**: a few short sections, after replacing this README
->    with the [README template](docs/_template-README.md).
-> 2. **`data/`**: the information about the training.
-> 3. **`content/`** (training instances only): the training materials.
-> 4. **`instructors/`** (training instances only): notes for
->    instructors: timing, preparation and teaching notes.
->
-> Everything else (the website layout, styling and scripts) works as it
-> is. `CITATION.cff` and `.zenodo.json` are generated automatically from
-> the data files: do not edit them by hand.
+How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.
+<!-- /generated:header -->
 
-## User Guide
+<!-- Write this yourself -->
 
-New to the template? See the **[SciLifeLab Training Webpage Template User Guide](https://scilifelab-training.github.io/scilifelab-training-template-user-guide/)**.
+This repository contains the website and teaching materials for the training "Working with Human data". The `main` branch holds the landing page, which lists all
+instances of the training. Each `release-YYMM` branch holds one instance
+(one time the training is given) and is published as its own website.
 
-The User Guide provides step-by-step instructions for:
+<!-- End of write this yourself. -->
 
-- creating your own copy of the template and previewing it on your computer;
-- setting up the landing page;
-- creating a training instance and adding your materials;
-- preparing your training materials for publication, citation, and reuse following FAIR principles.
+<!-- generated:course-information -->
+## Training information
 
-## Setting up the landing page
+- **Website:** <https://elisavettorstensson.github.io/Test-TrainingHub-template-/>
+- **Target audience:** This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in research. It is particularly relevant to those who collect, store, analyse, or share sensitive human research data.
+- **Expertise level:** Beginner
+- **Language:** English
+<!-- /generated:course-information -->
 
-The landing page is built from four data files:
+<!-- generated:learning-outcomes -->
+## Learning outcomes
 
-| File | Contents |
-|---|---|
-| `data/course.yml` | title, description, learning outcomes, keywords, topics, licence and DOI of the training |
-| `data/team.yml` | the founders and contributors of the training |
-| `data/website.yml` | logos, button labels, banner image and footer |
-| `data/instances.yml` | the training instances, and which one is current |
+After completing this training, participants will be able to:
 
-When you start using the template for your own training:
+- Identify personal data and recognise when human research data require additional safeguards
+- Explain the legal and ethical requirements that apply when collecting, using, and sharing human research data
+- Distinguish the roles and responsibilities of researchers, data controllers, and data processors.
+- Select appropriate measures for storing, transferring, and protecting sensitive research data.
+- Identify when controlled access is needed and choose a suitable repository for sharing sensitive research data.
+<!-- /generated:learning-outcomes -->
 
-1. In `data/website.yml`, set `template: false`. This removes the
-   template banner, and makes `CITATION.cff` and `.zenodo.json` describe
-   your training instead of the template.
-2. Replace this README with the [README template](docs/_template-README.md):
-   copy the contents of `docs/_template-README.md` over `README.md`, and
-   fill in the parts marked "Write this yourself". The other parts are
-   filled in automatically from your data files.
-3. Fill in the data files.
-4. Push to `main`. GitHub Actions renders the landing page, updates the
-   generated files, and publishes the landing page.
+## Training instances
 
-You can then delete the `_template/` folder: it contains the citation
-information of the template itself, which is only used while
-`template` is `true`.
+<!-- Write this yourself: the instances are listed on the landing page.
+     You can also list them here, with a link to each release-YYMM
+     branch and its website. -->
 
-## Working locally
+See the landing page for all instances of this training. The materials
+of each instance are on its own `release-YYMM` branch.
 
-The website is built with [Quarto](https://quarto.org/).
-
-After cloning the repository, create and activate the Python virtual
-environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Install the required dependencies:
-
-```bash
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-Preview the site with:
-
-```bash
-python scripts/preview.py
-```
-
-This builds the generated files, starts the preview, and updates it
-whenever you save a data file. Stop it with Ctrl+C.
-
-## Development and maintenance
-
-Technical documentation for developers and maintainers of the template
-is available in [`docs/developer/`](docs/developer/). This includes the
-landing page architecture, validation, generated files and deployment.
+<!-- End of write this yourself. -->
 
 <!-- generated:contributors -->
 ## Contributors
 
 | Name | Role | Author | ORCID | Affiliation |
 |------|------|--------|-------|-------------|
-| Ineke Luijten | Founder | Yes | [0000-0001-5768-275X](https://orcid.org/0000-0001-5768-275X) | SciLifeLab Training Hub |
-| Nina Norgren | Founder | Yes | [0000-0002-3823-1555](https://orcid.org/0000-0002-3823-1555) | SciLifeLab Training Hub |
-| Dimitris Panouris | Founder | Yes | [0009-0005-2282-2982](https://orcid.org/0009-0005-2282-2982) | SciLifeLab Training Hub |
+| Firstname1 Lastname1 | Founder | Yes |  | Institution or organisation |
+| Firstname2 Lastname2 | Founder | Yes |  | Institution or organisation |
+| Firstname3 Lastname3 | Contributor | Yes |  | Institution or organisation |
+| Firstname4 Lastname4 | Contributor | Yes |  | Institution or organisation |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
 
-## Contributing to the template
+## Contributing
 
-We welcome feedback and contributions to the template itself, such as
-bug reports, ideas for new features, and improvements to the layout,
-scripts or documentation.
+<!-- Write this yourself. -->
 
-- **Report a problem or suggest an improvement:** open an issue in the
-  [template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template/issues).
-- **Propose a change:** fork the
-  [template repository](https://github.com/SciLifeLab-Training/scilifelab-training-template)
-  and open a pull request. Changes to the landing page go to `main`,
-  and changes to the training instance pages go to `release-0000`.
+Found a mistake, or have an idea for improving this training? You're
+welcome to contribute. Create an issue in this repository. 
 
-The [CONTRIBUTING.md](CONTRIBUTING.md) file in this repository is part
-of the template: it explains how to contribute to a **training** made
-with the template, not to the template itself.
+<!-- End of write this yourself. -->
 
 <!-- generated:citation -->
 ## Citation
 
-If you use this software, please cite it as:
+If you use these materials, please cite them as:
 
-> Luijten, I.; Norgren, N.; Panouris, D. SciLifeLab Training Webpage Template. Version 1.0.0-alpha. https://scilifelab-training.github.io/scilifelab-training-template/
+> Lastname1, F.; Lastname2, F.; Lastname3, F.; Lastname4, F. Working with Human data. https://elisavettorstensson.github.io/Test-TrainingHub-template-/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
 
+<!-- generated:licence -->
 ## Licence
 
-Unless otherwise stated, the SciLifeLab Training Webpage Template is
-licensed under the
-[Creative Commons Attribution 4.0 International (CC BY 4.0) licence](https://creativecommons.org/licenses/by/4.0/).
+Unless otherwise stated, the training materials are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+<!-- /generated:licence -->
+
+<!-- generated:acknowledgements -->
+<!-- /generated:acknowledgements -->
+
+---
+
+This website was built with the
+[SciLifeLab Training Webpage Template](https://github.com/SciLifeLab-Training/scilifelab-training-template).

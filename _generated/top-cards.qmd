@@ -8,11 +8,7 @@
 </div>
 
 :::{.card-copy}
-Description of the content of the training.
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer pharetra vehicula est non feugiat. Maecenas nec cursus eros, at consectetur enim. Ut tincidunt eros ipsum, ut tempor tortor eleifend eu.
-
-Aliquam hendrerit dui tristique felis faucibus semper. Integer placerat, mauris id tempus ultricies, felis magna ultricies risus, nec ullamcorper nisi justo ut mi. Duis scelerisque molestie sollicitudin.
+How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.
 :::
 :::
 
@@ -25,9 +21,11 @@ Aliquam hendrerit dui tristique felis faucibus semper. Integer placerat, mauris 
 </div>
 
 :::{.card-copy}
-1. Learning outcome 1
-2. Learning outcome 2
-3. Learning outcome 3
+1. Identify personal data and recognise when human research data require additional safeguards
+2. Explain the legal and ethical requirements that apply when collecting, using, and sharing human research data
+3. Distinguish the roles and responsibilities of researchers, data controllers, and data processors.
+4. Select appropriate measures for storing, transferring, and protecting sensitive research data.
+5. Identify when controlled access is needed and choose a suitable repository for sharing sensitive research data.
 :::
 :::
 
@@ -40,10 +38,10 @@ Aliquam hendrerit dui tristique felis faucibus semper. Integer placerat, mauris 
 </div>
 
 :::{.card-copy}
-- Keyword 1
-- Keyword 2
-- Keyword 3
-- Keyword 4
+- Personal data
+- Research ethics
+- Data security
+- Controlled-access data sharing
 :::
 :::
 
@@ -56,10 +54,11 @@ Aliquam hendrerit dui tristique felis faucibus semper. Integer placerat, mauris 
 </div>
 
 :::{.card-copy}
-- Topic 1
-- Topic 2
-- Topic 3
-- Topic 4
+- Legal Frameworks for Human Data
+- Roles, Responsibilities, and Documentation When Working with Personal Data
+- Working Securely with Sensitive Human Data
+- Making correct Decisions when working with Sensitive personal Data
+- Depositing and Accessing Data in FEGA Sweden
 :::
 :::
 :::

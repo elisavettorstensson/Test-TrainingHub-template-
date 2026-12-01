@@ -1,41 +1,37 @@
 {
-  "title": "SciLifeLab Training Webpage Template",
-  "upload_type": "software",
-  "description": "<p>A Quarto-based template for creating, publishing and maintaining FAIR, reusable training websites with GitHub Pages. A landing page lists all instances of a training, and each training instance has its own website with an overview, schedule, content pages, syllabus and information pages, generated from structured data files.</p>\n<p>Website: <a href=\"https://scilifelab-training.github.io/scilifelab-training-template/\">https://scilifelab-training.github.io/scilifelab-training-template/</a></p>",
+  "title": "Working with Human data",
+  "upload_type": "lesson",
+  "description": "<p>How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.</p>\n<p>Training website: <a href=\"https://elisavettorstensson.github.io/Test-TrainingHub-template-/\">https://elisavettorstensson.github.io/Test-TrainingHub-template-/</a></p>",
   "creators": [
     {
-      "name": "Luijten, Ineke",
-      "affiliation": "SciLifeLab Training Hub",
-      "orcid": "0000-0001-5768-275X"
+      "name": "Lastname1, Firstname1",
+      "affiliation": "Institution or organisation"
     },
     {
-      "name": "Norgren, Nina",
-      "affiliation": "SciLifeLab Training Hub",
-      "orcid": "0000-0002-3823-1555"
+      "name": "Lastname2, Firstname2",
+      "affiliation": "Institution or organisation"
     },
     {
-      "name": "Panouris, Dimitris",
-      "affiliation": "SciLifeLab Training Hub",
-      "orcid": "0009-0005-2282-2982"
+      "name": "Lastname3, Firstname3",
+      "affiliation": "Institution or organisation"
+    },
+    {
+      "name": "Lastname4, Firstname4",
+      "affiliation": "Institution or organisation"
     }
   ],
   "keywords": [
-    "training",
-    "training materials",
-    "course website",
-    "template",
-    "Quarto",
-    "GitHub Pages",
-    "FAIR",
-    "open educational resources"
+    "Personal data",
+    "Research ethics",
+    "Data security",
+    "Controlled-access data sharing"
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "version": "1.0.0-alpha",
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "https://scilifelab-training.github.io/scilifelab-training-template/",
+      "identifier": "https://elisavettorstensson.github.io/Test-TrainingHub-template-/",
       "relation": "isSupplementedBy",
       "resource_type": "other"
     }
