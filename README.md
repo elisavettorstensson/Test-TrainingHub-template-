@@ -70,8 +70,8 @@ of each instance are on its own `release-YYMM` branch.
 |------|------|--------|-------|-------------|
 | Firstname1 Lastname1 | Founder | Yes |  | Institution or organisation |
 | Firstname2 Lastname2 | Founder | Yes |  | Institution or organisation |
-| Firstname3 Lastname3 | Contributor | Yes |  | Institution or organisation |
-| Firstname4 Lastname4 | Contributor | Yes |  | Institution or organisation |
+| Elisavet Torstensson | Contributor | Yes |  | NBIS |
+| Mattias Strömberg | Contributor | Yes |  | NBIS |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
@@ -90,7 +90,7 @@ welcome to contribute. Create an issue in this repository.
 
 If you use these materials, please cite them as:
 
-> Lastname1, F.; Lastname2, F.; Lastname3, F.; Lastname4, F. Working with Human data. https://elisavettorstensson.github.io/Test-TrainingHub-template-/
+> Lastname1, F.; Lastname2, F.; Torstensson, E.; Strömberg, M. Working with Human data. https://elisavettorstensson.github.io/Test-TrainingHub-template-/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

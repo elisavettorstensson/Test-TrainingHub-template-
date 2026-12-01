@@ -61,7 +61,7 @@ website:
 
       - src: "img/logos/nbis-neg.png"
         alt: "NBIS"
-        height: 56
+        height: 40
 
   # ==================================================
   # Labels

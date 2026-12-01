@@ -22,8 +22,8 @@
 </div>
 
 :::{.people-list}
-- Firstname3 Lastname3
-- Firstname4 Lastname4
+- Elisavet Torstensson
+- Mattias Strömberg
 :::
 :::
 :::

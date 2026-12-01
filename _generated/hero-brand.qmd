@@ -1,5 +1,5 @@
 <div class="hero__brand-item">
-  <img src="img/logos/nbis-neg.png" alt="NBIS" class="hero__partner-logo" style="--logo-height: 56px;">
+  <img src="img/logos/nbis-neg.png" alt="NBIS" class="hero__partner-logo" style="--logo-height: 40px;">
 </div>
 <div class="hero__brand-item">
   <img src="img/logos/scilifelab-neg.png" alt="SciLifeLab" class="hero__partner-logo" style="--logo-height: 56px;">

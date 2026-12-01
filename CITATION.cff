@@ -11,12 +11,12 @@ authors:
 - family-names: Lastname2
   given-names: Firstname2
   affiliation: Institution or organisation
-- family-names: Lastname3
-  given-names: Firstname3
-  affiliation: Institution or organisation
-- family-names: Lastname4
-  given-names: Firstname4
-  affiliation: Institution or organisation
+- family-names: Torstensson
+  given-names: Elisavet
+  affiliation: NBIS
+- family-names: Strömberg
+  given-names: Mattias
+  affiliation: NBIS
 keywords:
 - Personal data
 - Research ethics

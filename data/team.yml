@@ -76,18 +76,18 @@ team:
     # Contributors
     # --------------------------------------------------
 
-    - given_names: "Firstname3"
-      family_names: "Lastname3"
+    - given_names: "Elisavet"
+      family_names: "Torstensson"
       roles:
         - Contributor
-      affiliation: "Institution or organisation"
+      affiliation: "NBIS"
       orcid: ""
       citation_author: true
 
-    - given_names: "Firstname4"
-      family_names: "Lastname4"
+    - given_names: "Mattias"
+      family_names: "Strömberg"
       roles:
         - Contributor
-      affiliation: "Institution or organisation"
+      affiliation: "NBIS"
       orcid: ""
       citation_author: true
