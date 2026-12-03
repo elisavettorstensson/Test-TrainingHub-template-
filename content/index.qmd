@@ -1,25 +1,23 @@
 ---
-title: "Training Content Pages"
+title: "Working with Human Data"
 ---
 
 ---
 
 
-Use the training content pages to provide learning materials and activities for your training participants.
+*Working with Human Data* is a five-module course on handling human research data throughout a project. It covers the legal and ethical questions that arise during planning, how to store and protect data, how to clarify roles and responsibilities, and how to share or publish data when access needs to be restricted.
 
-You can organise the pages to suit the structure of your training (for example: by day, module, topic, or section) or structure them around what participants need to learn and do.
-
-In this template, the pages demonstrate how to use Markdown and Quarto to organise and format content. Use them as examples when creating your own training pages: find an example that suits your needs, copy the code snippet, and replace the demonstration text with your own. This way, you can build your pages without having to write Markdown from scratch.
-
-The template pages cover:
+Start with Module 1 if you’re new to the topic, or use the links below to go directly to the module you need.
 
 - [**Module 1 – How to structure a page:**](/content/module-1/introduction.qmd) Headings, paragraphs, text formatting, lists, tables, code blocks and other content elements.
 - [**Module 2 – How to highlight information:**](/content/module-2/introduction.qmd) Callouts for tips, notes, important information, and warnings.
 - [**Module 3 – How to add media and interactive elements:**](/content/module-3/introduction.qmd) Links, images, documents, and videos.
+- [**Module 4 – Making Correct Decisions when Working with Human Data (especially personal data)**](/content/module-4/Content-module-4.qmd) 
+- [**Module 5 – Depositing and Accessing Data in FEGA Sweden**](/content/module-5/Content-module-5.qmd) 
 
 ---
 
-If you want to learn more about Markdown, check out these free resources:
+If you want to learn more about Markdown that you will use it in order to create the modules, check out these free resources:
 
 - [Markdown Guide](https://www.markdownguide.org/) – A practical guide to writing Markdown.
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet) – A quick reference to common Markdown syntax.
