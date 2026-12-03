@@ -74,16 +74,15 @@ course:
   #
   # Basic information about the training.
 
-  title: "Training title"
-  subtitle: "Short subtitle describing the training."
+  title: "Working with Human Data"
+  subtitle: "Especially with sensitive personal data"
   description: >
-    Provide a short description of the training, including its main
-    topic, purpose, or focus.
+    How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.
 
   credits:
-    value: numerical value
-    unit: "hp/ECTS"
-    note: "E.g: specify whether formal approval of credits is determined by the participant's host university."
+    value: 
+    unit: ""
+    note: ""
 
   # --------------------------------------------------
   # Delivery
@@ -94,24 +93,22 @@ course:
   #
   # Replace the placeholder dates with the actual training dates.
   # Dates must use ISO format: YYYY-MM-DD.
-  start_date: "2026-01-01"
-  end_date: "2026-01-02"
+  start_date: ""
+  end_date: ""
 
-  duration: "Number of days"
-  mode: "Online / In-person / Hybrid"
+  duration: ""
+  mode: "Self-study"
   instruction:
-    - "Describe the main teaching format or activity, e.g. Self-study"
-    - "Add another teaching format or activity, e.g. Online lectures"
-    - "Add another teaching format or activity, e.g. In-person workshop"
+    - ""
     
   # Location is required. For a self-paced or online training, 
   # set location: "Online" instead of leaving it empty
-  location: "Venue name or online"
+  location: "Online"
 
   # The language of the training, e.g. "English" or "Swedish".
   # For other languages, use the three-letter code from
   # https://iso639-3.sil.org (e.g. "ita" for Italian).
-  language: "Language the training is provided in"
+  language: "English"
 
   # --------------------------------------------------
   # Educational information
@@ -121,26 +118,26 @@ course:
   # participants need to know beforehand, and what they
   # should learn from the training.
 
-  target_audience: "Describe the intended participant group"
-  expertise_level: "Beginner / Intermediate / Advanced"
+  target_audience: "This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in research. It is particularly relevant to those who collect, store, analyse, or share sensitive human research data."
+  expertise_level: "Beginner"
 
   prerequisites:
     knowledge:
-      - "Describe a required knowledge prerequisite"
-      - "Add another knowledge prerequisite"
+      - "No previous knowledge required"
+      - ""
     technical:
-      - "Describe a required technical prerequisite"
-      - "Add another technical prerequisite"
+      - ""
+      - ""
 
   learning_outcomes:
-    - "Add a learning outcome"
-    - "Add another learning outcome"
-    - "Add another learning outcome"
+    - "Identify personal data and recognise when human research data require additional safeguards."
+    - "Distinguish the roles and responsibilities of researchers, data controllers, and data processors."
+    - "Select appropriate measures for storing, transferring, and protecting sensitive research data."
 
   keywords:
-    - "Keyword 1"
-    - "Keyword 2"
-    - "Keyword 3"
+    - "Personal data"
+    - "Research ethics"
+    - "Data security"
 
   # --------------------------------------------------
   # Examination and assessment
@@ -152,9 +149,7 @@ course:
 
   examination:
     description: >
-      Describe how participants will be assessed, if applicable.
-      Remove or leave this field empty if the training does not
-      include an examination or other assessment.
+      
 
   # --------------------------------------------------
   # Administration
@@ -162,17 +157,17 @@ course:
   #
   # Organisations responsible for organising the training
   organizers:
-    - "Name of organizing institution"
-    - "Add another organizing institution"
+    - "NBIS"
+    - ""
 
   # Organisations providing educational content, if applicable. 
   content_providers:
-    - "Name of institution providing content"
-    - "Name of another institution providing content"
+    - "Data Management Team- NBIS"
+    - ""
 
   # Organisations funding the training, if applicable. 
   funding:
-    - funder: "Name of funding organisation"
+    - funder: ""
       grant_number: ""
       grant_title: ""
   
@@ -183,7 +178,7 @@ course:
   # Main contact address for questions about the training.
 
   contact:
-    email: "training@example.org"
+    email: "edu.intro-dm@nbis.se"
 
   # --------------------------------------------------
   # Reuse, citation and DOI

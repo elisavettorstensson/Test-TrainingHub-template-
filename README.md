@@ -1,11 +1,11 @@
 <!-- generated:header -->
-# Training title
+# Working with Human Data
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-*Short subtitle describing the training.*
+*Especially with sensitive personal data*
 
-Provide a short description of the training, including its main topic, purpose, or focus.
+How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -20,15 +20,13 @@ website.
 <!-- generated:course-information -->
 ## Training information
 
-- **Website:** <https://your-organisation.github.io/your-repository/2505/>
-- **Dates:** 2026-01-01 – 2026-01-02
-- **Duration:** Number of days
-- **Mode:** Online / In-person / Hybrid
-- **Location:** Venue name or online
-- **Target audience:** Describe the intended participant group
-- **Expertise level:** Beginner / Intermediate / Advanced
-- **Language:** Language the training is provided in
-- **Version:** 2505
+- **Website:** <https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/>
+- **Mode:** Self-study
+- **Location:** Online
+- **Target audience:** This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in research. It is particularly relevant to those who collect, store, analyse, or share sensitive human research data.
+- **Expertise level:** Beginner
+- **Language:** English
+- **Version:** 2702
 <!-- /generated:course-information -->
 
 <!-- generated:learning-outcomes -->
@@ -36,9 +34,9 @@ website.
 
 After completing this training, participants will be able to:
 
-- Add a learning outcome
-- Add another learning outcome
-- Add another learning outcome
+- Identify personal data and recognise when human research data require additional safeguards.
+- Distinguish the roles and responsibilities of researchers, data controllers, and data processors.
+- Select appropriate measures for storing, transferring, and protecting sensitive research data.
 <!-- /generated:learning-outcomes -->
 
 ## Repository contents
@@ -70,13 +68,15 @@ preparation and setup, with notes for each module.
 <!-- generated:contributors -->
 ## Contributors
 
-| Name | Role | ORCID | Affiliation |
-|------|------|-------|-------------|
-| Firstname1 Lastname1 | Training lead | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
-| Firstname2 Lastname2 | Training lead |  | Institution or organisation |
-| Firstname3 Lastname3 | Instructor |  | Institution or organisation |
-| Firstname4 Lastname4 | Contributor | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
-| Firstname5 Lastname5 | Contributor |  | Institution or organisation |
+| Name | Role | Author | ORCID | Affiliation |
+|------|------|--------|-------|-------------|
+| Firstname1 Lastname1 | Training lead | Yes | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
+| Firstname2 Lastname2 | Training lead | Yes |  | Institution or organisation |
+| Firstname3 Lastname3 | Instructor | Yes |  | Institution or organisation |
+| Firstname4 Lastname4 | Contributor | No | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
+| Firstname5 Lastname5 | Contributor | No |  | Institution or organisation |
+
+Only authors are credited in the [citation](#citation), and as creators on Zenodo. The others are listed on Zenodo as contributors.
 <!-- /generated:contributors -->
 
 
@@ -95,7 +95,7 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
-> Lastname1, F.; Lastname2, F.; Lastname3, F. Training title. Version 2505. https://your-organisation.github.io/your-repository/2505/
+> Lastname1, F.; Lastname2, F.; Lastname3, F. Working with Human Data. Version 2702. https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
@@ -116,11 +116,6 @@ Unless otherwise stated, the training materials are licensed under [CC BY 4.0](h
 
 
 <!-- generated:acknowledgements -->
-## Acknowledgements
-
-This training was funded by:
-
-- Name of funding organisation
 <!-- /generated:acknowledgements -->
 
 ---

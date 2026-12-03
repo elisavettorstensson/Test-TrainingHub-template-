@@ -1,7 +1,7 @@
 {
-  "title": "Training title",
+  "title": "Working with Human Data",
   "upload_type": "lesson",
-  "description": "<p>Provide a short description of the training, including its main topic, purpose, or focus.</p>\n<p>Training dates: 2026-01-01 – 2026-01-02.</p>\n<p>Training website: <a href=\"https://elisavettorstensson.github.io/Test-TrainingHub-template-/0000/\">https://elisavettorstensson.github.io/Test-TrainingHub-template-/0000/</a></p>\n<p>Funded by: Name of funding organisation.</p>",
+  "description": "<p>How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.</p>\n<p>Training website: <a href=\"https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/\">https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/</a></p>",
   "creators": [
     {
       "name": "Lastname1, Firstname1",
@@ -31,16 +31,17 @@
     }
   ],
   "keywords": [
-    "Keyword 1",
-    "Keyword 2",
-    "Keyword 3"
+    "Personal data",
+    "Research ethics",
+    "Data security"
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "version": "0000",
+  "version": "2702",
+  "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "https://elisavettorstensson.github.io/Test-TrainingHub-template-/0000/",
+      "identifier": "https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/",
       "relation": "isSupplementedBy",
       "resource_type": "other"
     }

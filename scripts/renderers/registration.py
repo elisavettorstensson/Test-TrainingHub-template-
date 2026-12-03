@@ -35,7 +35,7 @@ def _parse_date(value):
 
 def _format_date(value):
 
-    return _parse_date(value).strftime("%-d %B %Y")
+    return _parse_date(value).strftime("%d %B %Y")
 
 
 def _before_banner(opening_date):

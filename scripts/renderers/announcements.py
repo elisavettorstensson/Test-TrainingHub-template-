@@ -48,7 +48,7 @@ No active announcements.
         # Format YYYY-MM-DD as "10 May".
         if isinstance(announcement_date, date):
 
-            formatted_date = announcement_date.strftime("%-d %B")
+            formatted_date = announcement_date.strftime("%d %B")
 
         else:
 
@@ -150,7 +150,7 @@ There are currently no announcements.
         if isinstance(announcement_date, date):
 
             formatted_date = announcement_date.strftime(
-                "%-d %B %Y"
+                "%d %B %Y"
             )
 
         else:

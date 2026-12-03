@@ -113,12 +113,10 @@ website:
 
   welcome:
 
-    title: "Welcome to the training"
+    title: "Working with human data"
 
     text: >
-      Use this section to introduce the training. Briefly describe
-      what participants will learn, what they can expect, and what
-      they will find on this website.
+      This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.
 
     image:
       # Replace with the path to the welcome image.
@@ -160,7 +158,7 @@ website:
     # Set "enabled" to true to show the registration banner.
     # Set it to false if the training does not have registration
     # information or if you do not want to show it.
-    enabled: true
+    enabled: false
 
     opening_date: "2026-01-01"
     closing_date: "2026-12-31"
@@ -232,7 +230,7 @@ website:
       icon: "journal-text"
       href: "syllabus.qmd"
 
-    # Links to schedule page.
+  # Links to schedule page.
     schedule:
       title: "Schedule"
       description: "Programme, sessions and timings"
