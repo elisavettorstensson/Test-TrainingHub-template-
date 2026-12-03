@@ -39,14 +39,4 @@ faq:
 
   questions:
 
-    - question: "Example question 1"
-      answer: >
-        Provide the answer to the question here.
-
-    - question: "Example question 2"
-      answer: >
-        Provide the answer to the question here.
-
-    - question: "Example question 3"
-      answer: >
-        Provide the answer to the question here.
+    
