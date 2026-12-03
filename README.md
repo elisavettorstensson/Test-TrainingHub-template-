@@ -70,11 +70,11 @@ preparation and setup, with notes for each module.
 
 | Name | Role | Author | ORCID | Affiliation |
 |------|------|--------|-------|-------------|
-| Firstname1 Lastname1 | Training lead | Yes | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
-| Firstname2 Lastname2 | Training lead | Yes |  | Institution or organisation |
-| Firstname3 Lastname3 | Instructor | Yes |  | Institution or organisation |
-| Firstname4 Lastname4 | Contributor | No | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
-| Firstname5 Lastname5 | Contributor | No |  | Institution or organisation |
+| Elisavet Torstensson | Training lead | Yes |  | NBIS |
+| Mattias Strömberg | Training lead | Yes |  | NBIS |
+| Maria Vrettou | Instructor | Yes |  | NBIS |
+| Elin Kronander | Contributor | No |  | NBIS |
+| Niclas Jareborg | Contributor | No |  | NBIS |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo. The others are listed on Zenodo as contributors.
 <!-- /generated:contributors -->
@@ -95,7 +95,7 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
-> Lastname1, F.; Lastname2, F.; Lastname3, F. Working with Human Data. Version 2702. https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/
+> Torstensson, E.; Strömberg, M.; Vrettou, M. Working with Human Data. Version 2702. https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
