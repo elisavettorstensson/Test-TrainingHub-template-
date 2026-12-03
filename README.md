@@ -77,15 +77,6 @@ preparation and setup, with notes for each module.
 | Firstname5 Lastname5 | Contributor | No |  | Institution or organisation |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo. The others are listed on Zenodo as contributors.
-| Name | Role | Author | ORCID | Affiliation |
-|------|------|--------|-------|-------------|
-| Firstname1 Lastname1 | Training lead | Yes | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
-| Firstname2 Lastname2 | Training lead | Yes |  | Institution or organisation |
-| Firstname3 Lastname3 | Instructor | Yes |  | Institution or organisation |
-| Firstname4 Lastname4 | Contributor | No | [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000) | Institution or organisation |
-| Firstname5 Lastname5 | Contributor | No |  | Institution or organisation |
-
-Only authors are credited in the [citation](#citation), and as creators on Zenodo. The others are listed on Zenodo as contributors.
 <!-- /generated:contributors -->
 
 
