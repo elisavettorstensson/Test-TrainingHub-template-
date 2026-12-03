@@ -364,3 +364,11 @@ content:
     - id: module-3
       label: "Module 3"
       title: "Module 3 Title"
+
+    - id: module-4
+      label: "Module 4"
+      title: "Module 4 Title"
+
+    - id: module-5
+      label: "Module 5"
+      title: "Module 5 Title"
