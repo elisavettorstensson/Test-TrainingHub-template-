@@ -41,20 +41,4 @@ announcements:
 
   items:
 
-    - date: 2026-01-01
-      title: "Announcement title"
-      text: >
-        Provide a short update or important information
-        for participants.
-
-    - date: 2026-01-02
-      title: "Announcement title"
-      text: >
-        Provide a short update or important information
-        for participants.
-
-    - date: 2026-01-03
-      title: "Announcement title"
-      text: >
-        Provide a short update or important information
-        for participants.
+    
