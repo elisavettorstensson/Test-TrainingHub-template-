@@ -1,0 +1,63 @@
+<div class="course-links">
+
+<div class="course-section-label">
+
+QUICK LINKS
+
+</div>
+
+<div class="course-links-grid">
+<div class="course-link-card">
+
+<i class="bi bi-folder course-link-icon"></i>
+
+<div class="course-link-content">
+
+<h3>Content</h3>
+
+<p>Modules, slides and exercises</p>
+
+<a class="course-text-link" href="content/index.qmd">
+View content →
+</a>
+
+</div>
+
+</div>
+<div class="course-link-card">
+
+<i class="bi bi-journal-text course-link-icon"></i>
+
+<div class="course-link-content">
+
+<h3>Syllabus</h3>
+
+<p>Description, learning outcomes and prerequisites</p>
+
+<a class="course-text-link" href="syllabus.qmd">
+View syllabus →
+</a>
+
+</div>
+
+</div>
+<div class="course-link-card">
+
+<i class="bi bi-bookshelf course-link-icon"></i>
+
+<div class="course-link-content">
+
+<h3>Resources</h3>
+
+<p>Further reading, links and useful resources</p>
+
+<a class="course-text-link" href="resources.qmd">
+View resources →
+</a>
+
+</div>
+
+</div>
+</div>
+
+</div>

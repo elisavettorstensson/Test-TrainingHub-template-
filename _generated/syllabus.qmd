@@ -1,0 +1,84 @@
+<div class="course-syllabus-header">
+<div class="course-syllabus-header-main">
+<div class="course-page-label">Syllabus</div>
+<h1 class="course-page-title">Working with Human Data</h1>
+<p class="course-page-intro">Especially with sensitive personal data</p>
+</div>
+</div>
+<div class="course-syllabus">
+<section class="course-syllabus-section">
+<h2>Abstract</h2>
+<p>How do you handle human research data responsibly from study planning to data sharing? This five-module course introduces the legal and ethical requirements for working with personal data and shows how to apply them in everyday research. Through practical examples and a research case study, you’ll explore who is responsible for what, how to store and protect sensitive data, and how to share data through specialised repositories with controlled access.
+</p>
+<p class="course-syllabus-keywords"><strong>Keywords:</strong> Personal data · Research ethics · Data security</p>
+</section>
+<section class="course-syllabus-section">
+<h2>Details</h2>
+<dl class="course-syllabus-details">
+<div><dt>Delivery</dt><dd>Self-study</dd></div>
+<div><dt>Location</dt><dd>Online</dd></div>
+<div><dt>Language</dt><dd>English</dd></div>
+</dl>
+</section>
+<section class="course-syllabus-section">
+<h2>Learning outcomes</h2>
+<p>After completing this training, participants will be able to:</p>
+<ol class="course-syllabus-outcomes">
+<li><span class="course-syllabus-outcome-number"></span><span class="course-syllabus-outcome-text">Identify personal data and recognise when human research data require additional safeguards.</span></li>
+<li><span class="course-syllabus-outcome-number"></span><span class="course-syllabus-outcome-text">Distinguish the roles and responsibilities of researchers, data controllers, and data processors.</span></li>
+<li><span class="course-syllabus-outcome-number"></span><span class="course-syllabus-outcome-text">Select appropriate measures for storing, transferring, and protecting sensitive research data.</span></li>
+</ol>
+</section>
+<section class="course-syllabus-section">
+<h2>Target audience</h2>
+<p>This course is for researchers, PhD students, and research support staff who work with or plan to work with personal data in research. It is particularly relevant to those who collect, store, analyse, or share sensitive human research data.</p>
+<p><strong>Expertise level:</strong> Beginner</p>
+</section>
+<section class="course-syllabus-section">
+<h2>Prerequisites</h2>
+<div class="course-syllabus-columns">
+<div class="course-syllabus-column">
+<h3>Knowledge</h3>
+<ul>
+<li>No previous knowledge required</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="course-syllabus-section">
+<h2>Administration</h2>
+<div class="course-syllabus-columns">
+<div class="course-syllabus-column">
+<h3>Organising organisation(s)</h3>
+<ul>
+<li>NBIS</li>
+</ul>
+<h3>Content provider(s)</h3>
+<ul>
+<li>Data Management Team- NBIS</li>
+</ul>
+</div>
+<div class="course-syllabus-column">
+<h3>Team lead(s)</h3>
+<div class="course-syllabus-leaders">
+<div class="course-syllabus-leader">
+<strong>Elisavet Torstensson</strong>
+<span>NBIS</span>
+<a class="course-text-link" href="mailto:elisavet.torstensson@nblis.se">elisavet.torstensson@nblis.se</a>
+</div>
+<div class="course-syllabus-leader">
+<strong>Mattias Strömberg</strong>
+<span>NBIS</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="course-syllabus-section">
+<h2>Reuse</h2>
+<dl class="course-syllabus-details course-syllabus-reuse">
+<div><dt>Licence</dt><dd><a class="course-text-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></dd></div>
+<div class="course-syllabus-preferred-citation"><dt>Preferred citation</dt><dd>Torstensson, E.; Strömberg, M.; Vrettou, M. Working with Human Data. Version 2702. https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/</dd></div>
+</dl>
+</section>
+</div>

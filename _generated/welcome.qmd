@@ -1,0 +1,23 @@
+<div class="course-welcome-text">
+
+# Working with Human Data
+
+<div class="course-welcome-meta">
+<span class="course-welcome-item">
+<i class="bi bi-geo-alt"></i>
+Online
+</span>
+</div>
+
+## Working with human data
+
+This is a five-module course on how to manage human research data responsibly, from planning a study to sharing its results. Through practical examples and a case study, you’ll learn to recognise when data need extra protection, understand your legal and ethical responsibilities, and make informed decisions about how to store, transfer, and share sensitive data securely.
+
+
+</div>
+
+<div class="course-welcome-image">
+
+<img src="img/welcome-graphic-placeholder.svg" alt="Welcome illustration" class="course-welcome-graphic">
+
+</div>

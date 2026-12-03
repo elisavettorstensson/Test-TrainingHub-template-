@@ -1,0 +1,61 @@
+::: {.course-team}
+
+<div class="course-team-content">
+
+<div class="course-section-label">
+
+TEAM
+
+</div>
+
+<div class="course-team-member">
+
+
+
+<div class="course-team-details">
+
+<div class="course-team-name">
+Elisavet Torstensson
+</div>
+
+<div class="course-team-role">
+Training lead
+</div>
+
+<div class="course-team-affiliation">
+NBIS
+</div>
+
+</div>
+
+</div><div class="course-team-member">
+
+
+
+<div class="course-team-details">
+
+<div class="course-team-name">
+Mattias Strömberg
+</div>
+
+<div class="course-team-role">
+Training lead
+</div>
+
+<div class="course-team-affiliation">
+NBIS
+</div>
+
+</div>
+
+</div>
+
+<a class="course-team-link course-text-link" href="team.qmd">
+
+View full team →
+
+</a>
+
+</div>
+
+:::

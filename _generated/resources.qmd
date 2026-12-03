@@ -1,0 +1,26 @@
+<div class="course-resources-page">
+<header class="course-resources-header">
+<div class="course-page-label">Resources</div>
+<h1 class="course-page-title">Explore further after the training</h1>
+<p class="course-page-intro">Use this page to provide resources participants can explore after the training, including further reading, useful links, documentation, tools, datasets, and related training.
+</p>
+</header>
+<section class="course-resources-section">
+<div class="course-resources-section-header">
+<div class="course-resources-section-icon"><i class="bi bi-book"></i></div>
+<div class="course-resources-section-heading">
+<h2>Further reading</h2>
+<p>Books, papers, articles, reviews, and other material for deeper learning after the training.</p>
+</div>
+</div>
+<div class="course-resources-list">
+<div class="course-resource">
+<div class="course-resource-content">
+<h3>References</h3>
+<p>Here you can find the references of the material that has been used. 
+</p>
+</div>
+</div>
+</div>
+</section>
+</div>

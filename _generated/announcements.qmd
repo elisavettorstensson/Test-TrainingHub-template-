@@ -1,0 +1,19 @@
+::: {.course-announcements}
+
+<div class="course-announcements-content">
+
+<div class="course-section-label">
+
+ANNOUNCEMENTS
+
+</div>
+
+<div class="course-announcement-empty">
+
+No active announcements.
+
+</div>
+
+</div>
+
+:::
