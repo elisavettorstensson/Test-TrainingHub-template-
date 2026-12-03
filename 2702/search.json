@@ -189,6 +189,13 @@
     "text": "Nested callouts\nYou can place one callout inside another to group related information. For example, use a regular callout to introduce a topic, then place a collapsible callout inside it for supplementary details.\nMarkdown syntax\n::: {.callout-note}\n## Working with supplementary information\n\nThe expandable tip below provides an additional suggestion.\n\n::: {.callout-tip collapse=\"true\"}\n## More information\n\nSave your work regularly so you do not lose your changes.\n:::\n\n:::\nRendered result\n\n\n\n\n\n\nWorking with supplementary information\n\n\n\nThe expandable tip below provides an additional suggestion.\n\n\n\n\n\n\nMore information\n\n\n\n\n\nSave your work regularly so you do not lose your changes."
   },
   {
+    "objectID": "content/module-5/Content-module-5.html",
+    "href": "content/module-5/Content-module-5.html",
+    "title": "Module 5",
+    "section": "",
+    "text": "This is an older instance of this training. For the latest information, visit the newest training instance:  →\n\n\n\n\n    \n\n        \n\n            \n\n                \n\nWorking with Human Data\n\n                \n\n                \n\n                    \n\nOverview\nContent\n\nInformation\n\nResources\nTeam\nSyllabus\n\n\n\n                    \n\n                \n\n            \n\n            \n\n\n\n\n\n            \n\n        \n\n    \n\n\n    \n        \n            \n        \n        \n\n    Introduction\n\n\n    \n        Module 1\n        \n    \n    \n\n    How to structure a page\n\n\n    Headings and text\n\n\n    Lists and tables\n\n\n    Other content elements\n\n\n\n\n    \n        Module 2\n        \n    \n    \n\n    How to highlight information\n\n\n    Callout boxes\n\n\n    Collapsible callout boxes\n\n\n\n\n    \n        Module 3\n        \n    \n    \n\n    How to add media and interactive elements\n\n\n    Links\n\n\n    Images, presentations and videos"
+  },
+  {
     "objectID": "content/module-1/other-content-elements.html",
     "href": "content/module-1/other-content-elements.html",
     "title": "Other content elements",
@@ -292,6 +299,13 @@
     "title": "How to structure a page",
     "section": "In this module",
     "text": "In this module\n\nTopic 1 – Headings and text: Create headings and paragraphs, and apply basic text formatting.\nTopic 2 – Lists and tables: Organise information using bulleted and numbered lists, and present information in tables.\nTopic 3 – Other content elements: Use code blocks, block quotes, horizontal rules, and collapsible sections to structure content."
+  },
+  {
+    "objectID": "content/module-4/Content-module-4.html",
+    "href": "content/module-4/Content-module-4.html",
+    "title": "Module 4",
+    "section": "",
+    "text": "This is an older instance of this training. For the latest information, visit the newest training instance:  →\n\n\n\n\n    \n\n        \n\n            \n\n                \n\nWorking with Human Data\n\n                \n\n                \n\n                    \n\nOverview\nContent\n\nInformation\n\nResources\nTeam\nSyllabus\n\n\n\n                    \n\n                \n\n            \n\n            \n\n\n\n\n\n            \n\n        \n\n    \n\n\n    \n        \n            \n        \n        \n\n    Introduction\n\n\n    \n        Module 1\n        \n    \n    \n\n    How to structure a page\n\n\n    Headings and text\n\n\n    Lists and tables\n\n\n    Other content elements\n\n\n\n\n    \n        Module 2\n        \n    \n    \n\n    How to highlight information\n\n\n    Callout boxes\n\n\n    Collapsible callout boxes\n\n\n\n\n    \n        Module 3\n        \n    \n    \n\n    How to add media and interactive elements\n\n\n    Links\n\n\n    Images, presentations and videos"
   },
   {
     "objectID": "syllabus.html",
