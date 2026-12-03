@@ -1,0 +1,20 @@
+---
+title: "Module 4"
+order: 2
+---
+
+## References
+
+ELSI Checklist Template :
+
+<https://dsw.scilifelab.se/wizard/projects/8233e682-6739-4a03-af2e-fd21e714cb94>
+
+**Suggested pages:**
+
+RDMkit: <https://rdmkit.elixir-europe.org/>
+
+SciLifeLab RDM Guidelines: <https://data-guidelines.scilifelab.se/>
+
+IMY Swedish Authority for Privacy Protection (contact information):
+
+<https://www.imy.se/en/about-us/contact-us/>
