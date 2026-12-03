@@ -20,7 +20,7 @@ website.
 <!-- generated:course-information -->
 ## Training information
 
-- **Website:** <https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/>
+- **Website:** <https://elisavettorstensson.github.io/Test-TrainingHub-template-/0000/>
 - **Dates:** 2026-01-01 – 2026-01-02
 - **Duration:** Number of days
 - **Mode:** Online / In-person / Hybrid
@@ -28,7 +28,7 @@ website.
 - **Target audience:** Describe the intended participant group
 - **Expertise level:** Beginner / Intermediate / Advanced
 - **Language:** Language the training is provided in
-- **Version:** 2702
+- **Version:** 0000
 <!-- /generated:course-information -->
 
 <!-- generated:learning-outcomes -->
@@ -97,7 +97,7 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
-> Lastname1, F.; Lastname2, F.; Lastname3, F. Training title. Version 2702. https://elisavettorstensson.github.io/Test-TrainingHub-template-/2702/
+> Lastname1, F.; Lastname2, F.; Lastname3, F. Training title. Version 0000. https://elisavettorstensson.github.io/Test-TrainingHub-template-/0000/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->
