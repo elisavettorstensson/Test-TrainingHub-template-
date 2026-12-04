@@ -77,9 +77,9 @@ website:
         height: 46
         primary: true
 
-      - src: "img/logos/nbis-neg.png"
+      - src: "img/nbis-neg.png"
         alt: "NBIS"
-        height: 46
+        height: 40
 
       # - src: "img/nbis-neg.png"
       #   alt: "Partner organisation"
